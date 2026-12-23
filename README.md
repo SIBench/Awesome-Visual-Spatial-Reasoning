@@ -1377,6 +1377,15 @@ VLMs for the Metaverse</a></td>
 </thead>
 <tbody>
     <tr>
+    <td><a href="https://arxiv.org/abs/2610.32177">Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model</a></td>
+    <td>ARXIV</td>
+    <td>26-10</td>
+    <td><a href="https://github.com/neuroailab/psi-0.6">GitHub</a></td>
+    <td><img src="https://img.shields.io/github/stars/neuroailab/psi-0.6.svg?style=social&label=Star" alt="Star count"/></td>
+    <td>MindCube</td>
+    <td>--</td>
+  </tr>
+    <tr>
     <td><a href="https://arxiv.org/abs/2603.18892">MultihopSpatial: Multi-hop Compositional Spatial Reasoning Benchmark for Vision-Language Models</a></td>
     <td>ARXIV</td>
     <td>26-03</td>
